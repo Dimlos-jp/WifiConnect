@@ -66,7 +66,7 @@ built from the parameter types. The hidden API is reached with
 [AndroidHiddenApiBypass](https://github.com/LSPosed/AndroidHiddenApiBypass).
 
 Background: [Tasker Settings issue #83](https://github.com/joaomgcd/TaskerSettings/issues/83) and
-[a note article (Japanese)](https://note.com/dimlos/n/n25a297769eeb).
+[a Gist]([https://note.com/dimlos/n/n25a297769eeb](https://gist.github.com/Dimlos-jp/263d200bb54ecc7531d8047dd52e0ef5)).
 
 ## Status
 
