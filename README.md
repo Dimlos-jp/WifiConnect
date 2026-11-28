@@ -70,7 +70,7 @@ Background: [Tasker Settings issue #83](https://github.com/joaomgcd/TaskerSettin
 
 ## Status
 
-Early version. Verified on a Pixel 6a (Android 16): listing the saved networks, connecting by SSID, the adb broadcast, and receiving the result in MacroDroid and Tasker.
+Early version. Verified on a Pixel 6a (Android 16) and a Pixel 10 Pro (Android 17): listing the saved networks, connecting by SSID, the adb broadcast, and receiving the result in MacroDroid and Tasker.
 
 Not tested: other devices and Android versions, a saved network that is out of range, hidden networks.
 
