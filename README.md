@@ -5,20 +5,30 @@ It is a workaround for the case where normal apps are refused `getConfiguredNetw
 `com.google.android.wifi` module (seen with MacroDroid's "Connect to network" action and Tasker's "Connect To WiFi").
 Other apps trigger it with a broadcast Intent and can get the result back with another broadcast.
 
+## Install
+
+Download `WifiConnect-v0.1.apk` from the [Releases page](https://github.com/Dimlos-jp/WifiConnect/releases/tag/v0.1)
+and open it on the phone to install it (you may need to allow installing from that source).
+
+The release APK is signed with the debug key, so it can only be updated by installing another build signed with the
+same key.
+
+Then start [Shizuku](https://github.com/RikkaApps/Shizuku). Requires Android 11 or later.
+
 ## Build
+
+You only need this if you want to build the app yourself.
 
 Open the project in Android Studio and build. The Gradle wrapper jar is not included, so if the sync fails, run
 `gradle wrapper` once in the project folder. Use a JDK between 17 and 21 for Gradle 8.9.
 
-## Install
-
-Install the debug APK and start [Shizuku](https://github.com/RikkaApps/Shizuku):
+To install your own build:
 
 ```
 adb install -r app/build/outputs/apk/debug/app-debug.apk
 ```
 
-Requires Android 11 or later.
+A self-built APK is signed with a different key, so uninstall the release APK first.
 
 ## Usage
 
