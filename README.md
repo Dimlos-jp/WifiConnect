@@ -5,6 +5,12 @@ It is a workaround for the case where normal apps are refused `getConfiguredNetw
 `com.google.android.wifi` module (seen with MacroDroid's "Connect to network" action and Tasker's "Connect To WiFi").
 Other apps trigger it with a broadcast Intent and can get the result back with another broadcast.
 
+> **Note (2026-12-02):** Both apps have started to fix this themselves. The MacroDroid 6.3.1 beta (APK from the
+> MacroDroid beta forum thread, not on Google Play yet) adds "Use Shizuku" and "Fake UI touches" to *Connect to
+> Network*, and the Tasker developer has provided a test build (not public yet) in
+> [issue #83](https://github.com/joaomgcd/TaskerSettings/issues/83). Once these fixes are released, this app will
+> probably no longer be needed. It stays available as a workaround until then.
+
 ## Install
 
 Download `WifiConnect-v0.1.apk` from the [Releases page](https://github.com/Dimlos-jp/WifiConnect/releases/tag/v0.1)
